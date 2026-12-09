@@ -55,7 +55,7 @@
 
 # Recent Activity :zap:
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#9](https://github.com/primahagantha/phonecam/issues/9) in [primahagantha/phonecam](https://github.com/primahagantha/phonecam)
+1. 🔒 Closed issue [#10](https://github.com/primahagantha/phonecam/issues/10) in [primahagantha/phonecam](https://github.com/primahagantha/phonecam)
 <!--END_SECTION:activity-->
 
 ## Github Stats
