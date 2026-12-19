@@ -55,7 +55,7 @@
 
 # Recent Activity :zap:
 <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#10](https://github.com/primahagantha/phonecam/issues/10) in [primahagantha/phonecam](https://github.com/primahagantha/phonecam)
+1. 🎉 Merged PR [#15](https://github.com/primahagantha/mejuah/pull/15) in [primahagantha/mejuah](https://github.com/primahagantha/mejuah)
 <!--END_SECTION:activity-->
 
 ## Github Stats
