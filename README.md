@@ -55,7 +55,7 @@
 
 # Recent Activity :zap:
 <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#15](https://github.com/primahagantha/phonecam/issues/15) in [primahagantha/phonecam](https://github.com/primahagantha/phonecam)
+1. 🔒 Closed issue [#15](https://github.com/primahagantha/camwisp/issues/15) in [primahagantha/camwisp](https://github.com/primahagantha/camwisp)
 <!--END_SECTION:activity-->
 
 ## Github Stats
