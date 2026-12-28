@@ -55,7 +55,7 @@
 
 # Recent Activity :zap:
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#17](https://github.com/primahagantha/camwisp/issues/17) in [primahagantha/camwisp](https://github.com/primahagantha/camwisp)
+1. ❗ Opened issue [#19](https://github.com/primahagantha/camwisp/issues/19) in [primahagantha/camwisp](https://github.com/primahagantha/camwisp)
 <!--END_SECTION:activity-->
 
 ## Github Stats
