@@ -55,7 +55,7 @@
 
 # Recent Activity :zap:
 <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#19](https://github.com/primahagantha/camwisp/issues/19) in [primahagantha/camwisp](https://github.com/primahagantha/camwisp)
+1. 🎉 Merged PR [#20](https://github.com/primahagantha/camwisp/pull/20) in [primahagantha/camwisp](https://github.com/primahagantha/camwisp)
 <!--END_SECTION:activity-->
 
 ## Github Stats
